@@ -1,7 +1,7 @@
 ![status](https://i.imgur.com/VIgH7wW.jpg)
 
 This [service] is created to track tophackr services or Your services.  
-You can also make a [fork] of this project for your own purposes, before that read the [installation guide](config).
+You can also make a [fork] of this project for your own purposes, before that read the [installation guide](how-to-modify-files-to-your-own-status).
 
 ## Info
 
