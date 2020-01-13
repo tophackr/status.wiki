@@ -1,0 +1,1 @@
+[Old installation guide](old-installation-guide)
