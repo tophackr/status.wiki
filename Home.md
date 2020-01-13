@@ -23,10 +23,6 @@ Lorem ipsum dolor sit amet, consectetur adipisicing elit. Nihil, ipsum?
 
 If you have a problem, check [repository page][repository], [status page][status] or create [issues].
 
----
-
-[Old installation guide](old-installation-guide)
-
 [service]: https://status.tophackr.com
 [fork]: https://github.com/tophackr/status/fork
 [about.md]: https://github.com/tophackr/status/blob/master/about.md
